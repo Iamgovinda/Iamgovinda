@@ -82,9 +82,9 @@ I'm **Gobinda** — a data engineer based in Kathmandu, Nepal. I build data plat
 
 ## 🚀 Featured Projects
 
-### [AlgoViz](https://github.com/Iamgovinda/AlgoViz) — data structures & algorithms, visualized
+### [AlgoViz](https://iamgovinda.github.io/AlgoViz/) — data structures & algorithms, visualized
 
-<a href="https://github.com/Iamgovinda/AlgoViz">
+<a href="https://iamgovinda.github.io/AlgoViz/">
   <img src="https://raw.githubusercontent.com/Iamgovinda/AlgoViz/main/docs/sorting.png" alt="AlgoViz — interactive sorting visualizer" width="88%" />
 </a>
 
@@ -94,6 +94,7 @@ Six interactive visualizations in **one dependency-free HTML file**: sorting alg
 - Live counters, adjustable speed, pause & resume
 - Zero dependencies, no build step — open and explore
 
+<a href="https://iamgovinda.github.io/AlgoViz/"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-iamgovinda.github.io%2FAlgoViz-7c5cff?style=for-the-badge" alt="AlgoViz live demo" /></a>
 <a href="https://github.com/Iamgovinda/AlgoViz"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="AlgoViz repository" /></a>
 
 ### More projects
