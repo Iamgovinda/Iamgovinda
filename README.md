@@ -117,16 +117,16 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
-- [Packaging Internal Data Libraries with pyproject.toml: A Practical Guide for Data Teams](https://iamgovinda.github.io/signal-and-schema/blog/packaging-internal-data-libraries-pyproject-toml/) — Dec 13, 2026
-  Learn how to structure, version, and publish reusable Python data libraries using pyproject.toml for internal package registries.
-- [Cost-Aware Partitioning Strategies for Cloud Object Storage](https://iamgovinda.github.io/signal-and-schema/blog/cost-aware-partitioning-cloud-object-storage/) — Dec 13, 2026
+- [Cost-Aware Partitioning Strategies for Cloud Object Storage](https://gobinda.info.np/blog/cost-aware-partitioning-cloud-object-storage/) — Dec 13, 2026
   Learn how cost-aware partitioning strategies for cloud object storage prevent runaway infrastructure bills and improve analytical query performance.
-- [Why Your PySpark Joins Get Slower Every Month (and How to Fix the Shuffle)](https://iamgovinda.github.io/signal-and-schema/blog/pyspark-shuffle-joins-performance/) — Dec 12, 2026
+- [Why NULL Breaks Constraints and Joins in SQL Databases](https://gobinda.info.np/blog/why-null-breaks-constraints-joins-sql/) — Dec 13, 2026
+  Explore how NULL values alter SQL execution, break uniqueness and foreign key constraints, and silently change join logic.
+- [Packaging Internal Data Libraries with pyproject.toml: A Practical Guide for Data Teams](https://gobinda.info.np/blog/packaging-internal-data-libraries-pyproject-toml/) — Dec 13, 2026
+  Learn how to structure, version, and publish reusable Python data libraries using pyproject.toml for internal package registries.
+- [Why Your PySpark Joins Get Slower Every Month (and How to Fix the Shuffle)](https://gobinda.info.np/blog/pyspark-shuffle-joins-performance/) — Dec 12, 2026
   A practical guide to diagnosing and taming shuffle costs in PySpark: partition sizing, adaptive query execution, skew, and broadcast joins with real examples.
-- [Idempotent Airflow DAGs: Designing Pipelines You Can Safely Re-run](https://iamgovinda.github.io/signal-and-schema/blog/idempotent-airflow-dags/) — Dec 11, 2026
-  Retries, backfills, and manual reruns only work if your tasks can run twice without corrupting data.
-- [Gaps and Islands in SQL: Finding Streaks Without a Cursor](https://iamgovinda.github.io/signal-and-schema/blog/sql-gaps-and-islands/) — Dec 10, 2026
-  A practical tour of the gaps-and-islands technique using window functions.
+- [Idempotent Airflow DAGs: Designing Pipelines You Can Safely Re-run](https://gobinda.info.np/blog/idempotent-airflow-dags/) — Dec 11, 2026
+  Retries, backfills, and manual reruns only work if your tasks can run twice without corrupting data. Here is a practical blueprint for idempotent Airflow pipelines.
 <!-- BLOG_END -->
 
 <p align="center">
