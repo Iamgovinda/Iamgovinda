@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/gobindajamkatel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://gobinda.info.np"><img src="https://img.shields.io/badge/Blog-gobinda.info.np-22d3ee?style=for-the-badge&logo=rss&logoColor=white" alt="Blog" /></a>
+  <a href="https://gobinda.info.np"><img src="https://img.shields.io/badge/Portfolio-gobinda.info.np-22d3ee?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://gobinda.info.np/blog/"><img src="https://img.shields.io/badge/Writing-Read%20the%20blog-111827?style=for-the-badge&logo=rss&logoColor=white" alt="Writing and blog" /></a>
   <a href="mailto:jamkatelgovinda1@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -17,7 +18,7 @@ I'm **Gobinda** — a data engineer based in Kathmandu, Nepal. I build data plat
 - 🔭 Currently a **Software Engineer – Data at Leapfrog Technology**, building near-real-time healthcare data warehousing with **Azure Data Factory, Azure Synapse Analytics, Apache Airflow, Apache Doris, dbt and Power BI**.
 - 🧱 Before that: ETL/ELT pipelines and Medallion-architecture models with **Python, Snowflake, Databricks and Azure Data Factory**.
 - 💬 Ask me about **data engineering, SQL, Python, Django** — or anything about building data pipelines.
-- ✍️ I write about what I learn at **[gobinda.info.np](https://gobinda.info.np)**.
+- My [portfolio](https://gobinda.info.np) and [engineering writing](https://gobinda.info.np/blog/) are at gobinda.info.np.
 - 🌏 Nepali (native) · English · Hindi
 - ⚡ Fun fact: I ❤️ 📖 reading and 🏏 cricket.
 
@@ -117,20 +118,20 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
-- [Packaging Internal Data Libraries with pyproject.toml: A Practical Guide for Data Teams](https://iamgovinda.github.io/signal-and-schema/blog/packaging-internal-data-libraries-pyproject-toml/) — Dec 13, 2026
+- [Demystifying Apache Spark Structured Streaming Checkpoints](https://gobinda.info.np/blog/demystifying-apache-spark-structured-streaming-checkpoints/) - Dec 13, 2026
+  Learn how Apache Spark Structured Streaming checkpoints manage state, metadata, and fault tolerance in production pipelines.
+- [Why NULL Breaks Constraints and Joins in SQL Databases](https://gobinda.info.np/blog/why-null-breaks-constraints-joins-sql/) - Dec 13, 2026
+  Explore how NULL values alter SQL execution, break uniqueness and foreign key constraints, and silently change join logic.
+- [Packaging Internal Data Libraries with pyproject.toml: A Practical Guide for Data Teams](https://gobinda.info.np/blog/packaging-internal-data-libraries-pyproject-toml/) - Dec 13, 2026
   Learn how to structure, version, and publish reusable Python data libraries using pyproject.toml for internal package registries.
-- [Cost-Aware Partitioning Strategies for Cloud Object Storage](https://iamgovinda.github.io/signal-and-schema/blog/cost-aware-partitioning-cloud-object-storage/) — Dec 13, 2026
+- [Cost-Aware Partitioning Strategies for Cloud Object Storage](https://gobinda.info.np/blog/cost-aware-partitioning-cloud-object-storage/) - Dec 13, 2026
   Learn how cost-aware partitioning strategies for cloud object storage prevent runaway infrastructure bills and improve analytical query performance.
-- [Why Your PySpark Joins Get Slower Every Month (and How to Fix the Shuffle)](https://iamgovinda.github.io/signal-and-schema/blog/pyspark-shuffle-joins-performance/) — Dec 12, 2026
+- [Why Your PySpark Joins Get Slower Every Month (and How to Fix the Shuffle)](https://gobinda.info.np/blog/pyspark-shuffle-joins-performance/) - Dec 12, 2026
   A practical guide to diagnosing and taming shuffle costs in PySpark: partition sizing, adaptive query execution, skew, and broadcast joins with real examples.
-- [Idempotent Airflow DAGs: Designing Pipelines You Can Safely Re-run](https://iamgovinda.github.io/signal-and-schema/blog/idempotent-airflow-dags/) — Dec 11, 2026
-  Retries, backfills, and manual reruns only work if your tasks can run twice without corrupting data.
-- [Gaps and Islands in SQL: Finding Streaks Without a Cursor](https://iamgovinda.github.io/signal-and-schema/blog/sql-gaps-and-islands/) — Dec 10, 2026
-  A practical tour of the gaps-and-islands technique using window functions.
 <!-- BLOG_END -->
 
 <p align="center">
-  <a href="https://gobinda.info.np"><img src="https://img.shields.io/badge/Read%20More%20Posts-gobinda.info.np-22d3ee?style=for-the-badge&logo=rss&logoColor=white" alt="My blog" /></a>
+  <a href="https://gobinda.info.np/blog/"><img src="https://img.shields.io/badge/Read%20More%20Posts-gobinda.info.np%2Fblog-22d3ee?style=for-the-badge&logo=rss&logoColor=white" alt="My blog" /></a>
 </p>
 
 ---

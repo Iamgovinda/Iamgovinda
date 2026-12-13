@@ -7,7 +7,7 @@ from xml.etree import ElementTree
 
 import requests
 
-FEED_URL = "https://iamgovinda.github.io/signal-and-schema/rss.xml"
+FEED_URL = "https://gobinda.info.np/rss.xml"
 README_PATH = Path("README.md")
 MAX_POSTS = 5
 START_MARKER = "<!-- BLOG_START -->"
