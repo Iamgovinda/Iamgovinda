@@ -117,19 +117,16 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
-- [Model Serializer vs Dynamic Fields Model Serializer in DRF](https://gobinda.info.np/model-serializer-vs-dynamic-fields-model-serializer-in-drf) - Mar 04, 2023
-  
-  The Django REST Framework (DRF) uses the serializers ModelSerializer and DynamicFieldsModelSerializer to serialize and deserialize Django model instances.
-ModelSerializer is a serializer that creates fields on the fly using the model's defined fields...
-- [Decorators in Python!!!](https://gobinda.info.np/decorators-in-python) - Sep 10, 2022
-  
-  In general term, decorators are those who decorates something to make it prettier. Similarly, In python, decorators are those functions which decorates another function.
-Some Information related to python decorators:
-
-Decorators takes a function as a...
-- [MVC vs MVT architecture!!!](https://gobinda.info.np/mvc-vs-mvt-architecture) - Sep 09, 2022
-  
-  During the process of software development, a developer has to face lots of difficulties and problems. These issues need to be handled with some sort of mechanism to achieve the goal easily. And there’s the software design pattern that comes into the...
+- [Packaging Internal Data Libraries with pyproject.toml: A Practical Guide for Data Teams](https://iamgovinda.github.io/signal-and-schema/blog/packaging-internal-data-libraries-pyproject-toml/) — Dec 13, 2026
+  Learn how to structure, version, and publish reusable Python data libraries using pyproject.toml for internal package registries.
+- [Cost-Aware Partitioning Strategies for Cloud Object Storage](https://iamgovinda.github.io/signal-and-schema/blog/cost-aware-partitioning-cloud-object-storage/) — Dec 13, 2026
+  Learn how cost-aware partitioning strategies for cloud object storage prevent runaway infrastructure bills and improve analytical query performance.
+- [Why Your PySpark Joins Get Slower Every Month (and How to Fix the Shuffle)](https://iamgovinda.github.io/signal-and-schema/blog/pyspark-shuffle-joins-performance/) — Dec 12, 2026
+  A practical guide to diagnosing and taming shuffle costs in PySpark: partition sizing, adaptive query execution, skew, and broadcast joins with real examples.
+- [Idempotent Airflow DAGs: Designing Pipelines You Can Safely Re-run](https://iamgovinda.github.io/signal-and-schema/blog/idempotent-airflow-dags/) — Dec 11, 2026
+  Retries, backfills, and manual reruns only work if your tasks can run twice without corrupting data.
+- [Gaps and Islands in SQL: Finding Streaks Without a Cursor](https://iamgovinda.github.io/signal-and-schema/blog/sql-gaps-and-islands/) — Dec 10, 2026
+  A practical tour of the gaps-and-islands technique using window functions.
 <!-- BLOG_END -->
 
 <p align="center">
@@ -167,21 +164,3 @@ Decorators takes a function as a...
 <div align="center">
   <sub>⭐ Thanks for stopping by — feel free to explore my repositories.</sub>
 </div>
-
-
-## 📝 Latest Blog Posts
-
-<!-- BLOG_START -->
-- [Packaging Internal Data Libraries with pyproject.toml: A Practical Guide for Data Teams](https://iamgovinda.github.io/signal-and-schema/blog/packaging-internal-data-libraries-pyproject-toml/) — Dec 13, 2026
-  Learn how to structure, version, and publish reusable Python data libraries using pyproject.toml for internal package registries.
-- [Cost-Aware Partitioning Strategies for Cloud Object Storage](https://iamgovinda.github.io/signal-and-schema/blog/cost-aware-partitioning-cloud-object-storage/) — Dec 13, 2026
-  Learn how cost-aware partitioning strategies for cloud object storage prevent runaway infrastructure bills and improve analytical query performance.
-- [Why Your PySpark Joins Get Slower Every Month (and How to Fix the Shuffle)](https://iamgovinda.github.io/signal-and-schema/blog/pyspark-shuffle-joins-performance/) — Dec 12, 2026
-  A practical guide to diagnosing and taming shuffle costs in PySpark: partition sizing, adaptive query execution, skew, and broadcast joins with real examples.
-- [Idempotent Airflow DAGs: Designing Pipelines You Can Safely Re-run](https://iamgovinda.github.io/signal-and-schema/blog/idempotent-airflow-dags/) — Dec 11, 2026
-  Retries, backfills, and manual reruns only work if your tasks can run twice without corrupting data.
-- [Gaps and Islands in SQL: Finding Streaks Without a Cursor](https://iamgovinda.github.io/signal-and-schema/blog/sql-gaps-and-islands/) — Dec 10, 2026
-  A practical tour of the gaps-and-islands technique using window functions.
-<!-- BLOG_END -->
-
-[Read more articles →](https://iamgovinda.github.io/signal-and-schema/blog/)
