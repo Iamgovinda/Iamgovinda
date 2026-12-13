@@ -18,7 +18,7 @@ I'm **Gobinda** — a data engineer based in Kathmandu, Nepal. I build data plat
 - 🧱 Before that: ETL/ELT pipelines and Medallion-architecture models with **Python, Snowflake, Databricks and Azure Data Factory**.
 - 💬 Ask me about **data engineering, SQL, Python, Django** — or anything about building data pipelines.
 - ✍️ I write about what I learn at **[gobinda.info.np](https://gobinda.info.np)**.
-- 🌏 Nepali (native) · English · Hindi · German (A2)
+- 🌏 Nepali (native) · English · Hindi
 - ⚡ Fun fact: I ❤️ 📖 reading and 🏏 cricket.
 
 ---
@@ -96,7 +96,7 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 
 - Animated comparisons, swaps, pivots and visit order
 - Race up to four sort algorithms on the same array with live operation counts
-- Live counters, adjustable speed, pause & resume
+- Light & dark themes, live counters, adjustable speed, pause & resume
 - Zero dependencies, no build step — open and explore
 
 <a href="https://iamgovinda.github.io/AlgoViz/"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-iamgovinda.github.io%2FAlgoViz-7c5cff?style=for-the-badge" alt="AlgoViz live demo" /></a>
