@@ -1,42 +1,41 @@
-name: Update Blog Posts
+name: Update latest Signal & Schema posts
+
 on:
   schedule:
-    - cron: '0 0 * * *'  # Daily at midnight
+    - cron: "0 */6 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
+
+permissions:
+  contents: write
 
 jobs:
   update-readme:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write  # Add this permission
     steps:
-      - uses: actions/checkout@v4
+      - name: Check out profile repository
+        uses: actions/checkout@v4
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}  # Add this line
           fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.x'
+          python-version: "3.x"
 
-      - name: Install dependencies
-        run: pip install requests
+      - name: Install script dependency
+        run: python -m pip install requests
 
-      - name: Update README
+      - name: Refresh latest blog posts
         run: python scripts/update-blogs.py
 
-      - name: Commit and push changes
+      - name: Commit README when changed
         run: |
-          # Check if there are changes
-          if [ -n "$(git status --porcelain)" ]; then
-            git config --global user.name "GitHub Actions"
-            git config --global user.email "actions@github.com"
-            git add README.md
-            git commit -m "📚 Update latest blog posts"
-            git push origin HEAD:main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "README is already up to date."
           else
-            echo "No changes to commit"
+            git commit -m "Update latest Signal & Schema posts"
+            git push origin HEAD:main
           fi
