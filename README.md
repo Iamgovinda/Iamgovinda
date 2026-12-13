@@ -1,25 +1,73 @@
 <div align="center">
-<img src="https://github.com/Iamgovinda/Iamgovinda/blob/main/images/github-header-image.png" align="center" style="width: 100%" />
-</div>  
-  
- 
-  
-  
+  <img src="https://raw.githubusercontent.com/Iamgovinda/Iamgovinda/main/images/github-header-image.png" width="100%" alt="Hi, I am Gobinda — Software / Data Engineer" />
+</div>
 
-- 🌱 Currently focused on Data and Data Engineering.
+<p align="center">
+  <a href="https://linkedin.com/in/gobindajamkatel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://gobinda.info.np"><img src="https://img.shields.io/badge/Blog-gobinda.info.np-22d3ee?style=for-the-badge&logo=rss&logoColor=white" alt="Blog" /></a>
+  <a href="mailto:jamkatelgovinda1@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-- ❓ Ask me about anything related to **Python**, **Django**, **Django Rest Framework**, **Javascript**, **React**. 
-  
-- 📖 I write blog at: https://gobinda.info.np
+---
 
-- 📫 How to reach me jamkatelgovinda1@gmail.com
+## 👋 About Me
 
-- ⚡ Fun fact: I ❤️ 📖🏏  
-  
+I'm **Gobinda** — a software & data engineer who enjoys clean backends, understandable data pipelines, and explaining how things work.
 
-<br/>  
+- 🌱 Currently going deeper into **Data Engineering** — pipelines, data modeling, and the tooling around them.
+- 💬 Ask me about **Python · Django · Django REST Framework · JavaScript · React** — happy to help.
+- ✍️ I write about what I learn at **[gobinda.info.np](https://gobinda.info.np)**.
+- ⚡ Fun fact: I ❤️ 📖 reading and 🏏 cricket.
 
-## My Latest Blog Posts 👇
+---
+
+## 🛠 Tech Stack
+
+<div align="center">
+
+**Frontend**  
+<img src="https://skillicons.dev/icons?i=js,react,html,css,bootstrap,sass,mui" alt="Frontend skills" />
+
+**Backend & Databases**  
+<img src="https://skillicons.dev/icons?i=python,django,postgres,mysql" alt="Backend skills" />
+
+**DevOps & Cloud**  
+<img src="https://skillicons.dev/icons?i=git,linux,nginx,aws" alt="DevOps skills" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+### [AlgoViz](https://github.com/Iamgovinda/AlgoViz) — data structures & algorithms, visualized
+
+<a href="https://github.com/Iamgovinda/AlgoViz">
+  <img src="https://raw.githubusercontent.com/Iamgovinda/AlgoViz/main/docs/sorting.png" alt="AlgoViz — interactive sorting visualizer" width="88%" />
+</a>
+
+Six interactive visualizations in **one dependency-free HTML file**: sorting algorithms, binary & linear search, stack & queue, linked lists, binary search trees, and BFS/DFS graph traversal.
+
+- Animated comparisons, swaps, pivots and visit order
+- Live counters, adjustable speed, pause & resume
+- Zero dependencies, no build step — open and explore
+
+<a href="https://github.com/Iamgovinda/AlgoViz"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="AlgoViz repository" /></a>
+
+### More projects
+
+| Project | Description |
+| :-- | :-- |
+| **[django-text-utils](https://github.com/Iamgovinda/django-text-utils)** | Text editing utilities and helpers for Django |
+| **[emotion-detection-system](https://github.com/Iamgovinda/emotion-detection-system)** | Emotion detection with TensorFlow, DRF and React |
+| **[sign-language-prediction-with-react](https://github.com/Iamgovinda/sign-language-prediction-with-react)** | Sign-language prediction using React and MediaPipe |
+| **[ecommerce-be](https://github.com/Iamgovinda/ecommerce-be)** | Backend for an e-commerce application |
+| **[blood-bank-management-system](https://github.com/Iamgovinda/blood-bank-management-system)** | Blood bank management system built with Django |
+
+---
+
+## 📝 Latest Blog Posts
+
 <!-- BLOG_START -->
 - [Model Serializer vs Dynamic Fields Model Serializer in DRF](https://gobinda.info.np/model-serializer-vs-dynamic-fields-model-serializer-in-drf) - Mar 04, 2023
   
@@ -36,85 +84,38 @@ Decorators takes a function as a...
   During the process of software development, a developer has to face lots of difficulties and problems. These issues need to be handled with some sort of mechanism to achieve the goal easily. And there’s the software design pattern that comes into the...
 <!-- BLOG_END -->
 
+<p align="center">
+  <a href="https://gobinda.info.np"><img src="https://img.shields.io/badge/Read%20More%20Posts-gobinda.info.np-22d3ee?style=for-the-badge&logo=rss&logoColor=white" alt="My blog" /></a>
+</p>
 
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
+---
 
+## 📊 GitHub Stats
 
-
-### Frontend  
-<div align="center">  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://mui.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mui.png" alt="Material UI" height="50" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://sass-lang.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/sass-original.svg" alt="Sass" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-</div>
-
-</td><td valign="top" width="40%">
-
-
-
-### Backend  
-<div align="center">  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://www.djangoproject.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/django-original.svg" alt="Django" height="50" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-<a href="https://www.postgresql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="50" /></a>  
-</div>
-
-</td><td valign="top" width="33%">
-
-
-
-### DevOps  
-<div align="center">  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.nginx.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nginx-original.svg" alt="Nginx" height="50" /></a>  
-<a href="https://aws.amazon.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="50" /></a>  
-</div>
-
-</td></tr></table>  
-
-<br/>  
-
-
-## Connect with me  
 <div align="center">
-<a href="https://github.com/Iamgovinda" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.facebook.com/govinda.jamkatel.98" target="_blank">
-<img src=https://img.shields.io/badge/facebook-%232E87FB.svg?&style=for-the-badge&logo=facebook&logoColor=white alt=facebook style="margin-bottom: 5px;" />
-</a>
-<a href="https://hashnode.com/@Iamgovinda" target="_blank">
-<img src=https://img.shields.io/badge/hashnode-%232962FF.svg?&style=for-the-badge&logo=hashnode&logoColor=white alt=hashnode style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/gobindajamkatel" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://instagram.com/govindajamkatel" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>  
-</div>  
-  
-
-<br/>  
-
-
-## Github Stats  
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Iamgovinda&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=darcula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Iamgovinda&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Iamgovinda&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iamgovinda&layout=compact&langs_count=6&theme=dracula&hide_border=true" alt="Top languages" />
 </div>
 
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Iamgovinda&theme=dracula&hide_border=true" alt="GitHub streak" />
+</div>
 
+---
 
-<div align="center"></div>
+## 🤝 Connect with me
+
+<div align="center">
+  <a href="https://github.com/Iamgovinda"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/gobindajamkatel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://hashnode.com/@Iamgovinda"><img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode" /></a>
+  <a href="https://instagram.com/govindajamkatel"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/govinda.jamkatel.98"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="mailto:jamkatelgovinda1@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</div>
+
 <br />
 
-----
-<div align="center">Generated using <a href="https://profilinator.rishav.dev/" target="_blank">Github Profilinator</a></div>
+<div align="center">
+  <sub>⭐ Thanks for stopping by — feel free to explore my repositories.</sub>
+</div>
