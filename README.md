@@ -12,11 +12,13 @@
 
 ## 👋 About Me
 
-I'm **Gobinda** — a software & data engineer who enjoys clean backends, understandable data pipelines, and explaining how things work.
+I'm **Gobinda** — a data engineer based in Kathmandu, Nepal. I build data platforms that turn messy source systems into reliable, analytics-ready datasets, and I enjoy explaining how they work.
 
-- 🌱 Currently going deeper into **Data Engineering** — pipelines, data modeling, and the tooling around them.
-- 💬 Ask me about **Python · Django · Django REST Framework · JavaScript · React** — happy to help.
+- 🔭 Currently a **Software Engineer – Data at Leapfrog Technology**, building near-real-time healthcare data warehousing with **Azure Synapse Analytics, Apache Doris, dbt and Power BI**.
+- 🧱 Before that: ETL/ELT pipelines and Medallion-architecture models with **Python, Snowflake, Databricks and Azure Data Factory**.
+- 💬 Ask me about **data engineering, SQL, Python, Django** — or anything about building data pipelines.
 - ✍️ I write about what I learn at **[gobinda.info.np](https://gobinda.info.np)**.
+- 🌏 Nepali (native) · English · Hindi · German (A2)
 - ⚡ Fun fact: I ❤️ 📖 reading and 🏏 cricket.
 
 ---
@@ -25,16 +27,56 @@ I'm **Gobinda** — a software & data engineer who enjoys clean backends, unders
 
 <div align="center">
 
-**Frontend**  
-<img src="https://skillicons.dev/icons?i=js,react,html,css,bootstrap,sass,mui" alt="Frontend skills" />
+**Data Engineering & Analytics**  
+<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" alt="Snowflake" />
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark" />
+<img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logoColor=white" alt="dbt" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 
-**Backend & Databases**  
-<img src="https://skillicons.dev/icons?i=python,django,postgres,mysql" alt="Backend skills" />
+**Languages & Frameworks**  
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,js,react,nodejs" alt="Python, Django, FastAPI, JavaScript, React, Node.js" />
 
-**DevOps & Cloud**  
-<img src="https://skillicons.dev/icons?i=git,linux,nginx,aws" alt="DevOps skills" />
+**Databases**  
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite" alt="PostgreSQL, MySQL, MongoDB, SQLite" />
+
+**Cloud & DevOps**  
+<img src="https://skillicons.dev/icons?i=azure,aws,git,nginx,linux" alt="Azure, AWS, Git, Nginx, Linux" />
 
 </div>
+
+---
+
+## 💼 Experience
+
+### Software Engineer – Data · Leapfrog Technology
+`Aug 2026 – Present` · Kathmandu, Nepal
+
+- Building near-real-time data warehousing and reporting with **Azure Synapse Analytics, Apache Doris, dbt and Power BI**, integrating Microsoft Dataverse as a primary source.
+- Automating **CI/CD** for warehouse components, transformations and related workflows.
+- Working within **HIPAA / PHI** requirements — data masking and row-level security — alongside data modeling, migration and query-performance optimization.
+
+### Software Engineer – Data · Insight Workshop
+`Jun 2023 – Jul 2026` · Lalitpur, Nepal
+
+- Designed and built end-to-end data pipelines and warehouse models for **Packsize** using **Python, Snowflake, Databricks and Azure Data Factory**.
+- Implemented **Medallion Architecture** (Bronze/Silver/Gold) ingestion, cleansing and delivery, plus SQL-based validation, de-duplication and quality checks.
+- Contributed to **PackGPT**, Packsize's internal AI chatbot — React UI refactors and custom FastAPI services.
+
+### Full Stack Software Engineer · Insight Workshop
+`Jun 2022 – May 2023` · Lalitpur, Nepal
+
+- Built REST APIs with **Django REST Framework** and React UIs for internal products including **LevelUp** and **Spark**.
+- Implemented WebSockets (Django Channels), background jobs (Django Q Cluster), Knox authentication with RBAC, and deployments on AWS S3/EC2 with Nginx.
+
+---
+
+## 🎓 Education & Certifications
+
+**Bachelor of Computer Application (BCA)** · Tribhuvan University, Nepal
+`2019 – 2023` · Final grade 3.56 / 4.0 · EQF level 6
+
+**AWS — Introduction to Generative AI** · `Nov 2025`
 
 ---
 
@@ -58,11 +100,11 @@ Six interactive visualizations in **one dependency-free HTML file**: sorting alg
 
 | Project | Description |
 | :-- | :-- |
-| **[django-text-utils](https://github.com/Iamgovinda/django-text-utils)** | Text editing utilities and helpers for Django |
-| **[emotion-detection-system](https://github.com/Iamgovinda/emotion-detection-system)** | Emotion detection with TensorFlow, DRF and React |
-| **[sign-language-prediction-with-react](https://github.com/Iamgovinda/sign-language-prediction-with-react)** | Sign-language prediction using React and MediaPipe |
+| **[django-text-utils](https://github.com/Iamgovinda/django-text-utils)** | Reusable text-editing utilities and helpers for Django |
+| **[sign-language-prediction-with-react](https://github.com/Iamgovinda/sign-language-prediction-with-react)** | Real-time sign-language recognition with MediaPipe and React |
+| **[emotion-detection-system](https://github.com/Iamgovinda/emotion-detection-system)** | Real-time facial emotion detection — TensorFlow, DRF and React with WebSockets |
 | **[ecommerce-be](https://github.com/Iamgovinda/ecommerce-be)** | Backend for an e-commerce application |
-| **[blood-bank-management-system](https://github.com/Iamgovinda/blood-bank-management-system)** | Blood bank management system built with Django |
+| **[blood-bank-management-system](https://github.com/Iamgovinda/blood-bank-management-system)** | Blood bank platform with role-based access for donors and admins |
 
 ---
 
