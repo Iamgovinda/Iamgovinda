@@ -92,9 +92,10 @@ I'm **Gobinda** — a data engineer based in Kathmandu, Nepal. I build data plat
   <img src="https://raw.githubusercontent.com/Iamgovinda/AlgoViz/main/docs/sorting.png" alt="AlgoViz — interactive sorting visualizer" width="88%" />
 </a>
 
-Six interactive visualizations in **one dependency-free HTML file**: sorting algorithms, binary & linear search, stack & queue, linked lists, binary search trees, and BFS/DFS graph traversal.
+Six interactive visualizations plus a head-to-head algorithm race, all in **one dependency-free HTML file**: sorting algorithms, binary & linear search, stack & queue, linked lists, binary search trees, BFS/DFS graph traversal, and a Compare tab with complexity cheat sheets.
 
 - Animated comparisons, swaps, pivots and visit order
+- Race up to four sort algorithms on the same array with live operation counts
 - Live counters, adjustable speed, pause & resume
 - Zero dependencies, no build step — open and explore
 
