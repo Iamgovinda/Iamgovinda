@@ -14,7 +14,7 @@
 
 I'm **Gobinda** — a data engineer based in Kathmandu, Nepal. I build data platforms that turn messy source systems into reliable, analytics-ready datasets, and I enjoy explaining how they work.
 
-- 🔭 Currently a **Software Engineer – Data at Leapfrog Technology**, building near-real-time healthcare data warehousing with **Azure Synapse Analytics, Apache Doris, dbt and Power BI**.
+- 🔭 Currently a **Software Engineer – Data at Leapfrog Technology**, building near-real-time healthcare data warehousing with **Azure Data Factory, Azure Synapse Analytics, Apache Airflow, Apache Doris, dbt and Power BI**.
 - 🧱 Before that: ETL/ELT pipelines and Medallion-architecture models with **Python, Snowflake, Databricks and Azure Data Factory**.
 - 💬 Ask me about **data engineering, SQL, Python, Django** — or anything about building data pipelines.
 - ✍️ I write about what I learn at **[gobinda.info.np](https://gobinda.info.np)**.
@@ -29,6 +29,10 @@ I'm **Gobinda** — a data engineer based in Kathmandu, Nepal. I build data plat
 
 **Data Engineering & Analytics**  
 <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" alt="Snowflake" />
+<img src="https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Data Factory" />
+<img src="https://img.shields.io/badge/Azure%20Synapse%20Analytics-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Synapse Analytics" />
+<img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
+<img src="https://img.shields.io/badge/Apache%20Doris-444FD9?style=for-the-badge&logo=apachedoris&logoColor=white" alt="Apache Doris" />
 <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
 <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark" />
 <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logoColor=white" alt="dbt" />
