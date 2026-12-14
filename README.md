@@ -118,16 +118,16 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
-- [Demystifying Apache Spark Structured Streaming Checkpoints](https://gobinda.info.np/blog/demystifying-apache-spark-structured-streaming-checkpoints/) - Dec 13, 2026
+- [Practical Snowpipe Ingestion Patterns for Low‑Latency Data Pipelines](https://gobinda.info.np/blog/practical-snowpipe-ingestion-patterns/) — Dec 13, 2026
+  Learn concrete Snowpipe ingestion patterns, trade‑offs, and implementation steps that let data engineers build reliable low‑latency pipelines on Snowflake.
+- [Choosing Between Synapse Dedicated SQL Pools and Serverless](https://gobinda.info.np/blog/synapse-dedicated-sql-pools-vs-serverless/) — Dec 13, 2026
+  Learn when to use dedicated SQL pools versus serverless SQL pools in Azure Synapse Analytics for your data warehouse workloads.
+- [Demystifying Apache Spark Structured Streaming Checkpoints](https://gobinda.info.np/blog/demystifying-apache-spark-structured-streaming-checkpoints/) — Dec 13, 2026
   Learn how Apache Spark Structured Streaming checkpoints manage state, metadata, and fault tolerance in production pipelines.
-- [Why NULL Breaks Constraints and Joins in SQL Databases](https://gobinda.info.np/blog/why-null-breaks-constraints-joins-sql/) - Dec 13, 2026
+- [Why NULL Breaks Constraints and Joins in SQL Databases](https://gobinda.info.np/blog/why-null-breaks-constraints-joins-sql/) — Dec 13, 2026
   Explore how NULL values alter SQL execution, break uniqueness and foreign key constraints, and silently change join logic.
-- [Packaging Internal Data Libraries with pyproject.toml: A Practical Guide for Data Teams](https://gobinda.info.np/blog/packaging-internal-data-libraries-pyproject-toml/) - Dec 13, 2026
+- [Packaging Internal Data Libraries with pyproject.toml: A Practical Guide for Data Teams](https://gobinda.info.np/blog/packaging-internal-data-libraries-pyproject-toml/) — Dec 13, 2026
   Learn how to structure, version, and publish reusable Python data libraries using pyproject.toml for internal package registries.
-- [Cost-Aware Partitioning Strategies for Cloud Object Storage](https://gobinda.info.np/blog/cost-aware-partitioning-cloud-object-storage/) - Dec 13, 2026
-  Learn how cost-aware partitioning strategies for cloud object storage prevent runaway infrastructure bills and improve analytical query performance.
-- [Why Your PySpark Joins Get Slower Every Month (and How to Fix the Shuffle)](https://gobinda.info.np/blog/pyspark-shuffle-joins-performance/) - Dec 12, 2026
-  A practical guide to diagnosing and taming shuffle costs in PySpark: partition sizing, adaptive query execution, skew, and broadcast joins with real examples.
 <!-- BLOG_END -->
 
 <p align="center">
