@@ -118,16 +118,16 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
+- [How do you design LLM function calling patterns that fail gracefully?](https://gobinda.info.np/blog/llm-function-calling-patterns-fail-gracefully/) — Dec 14, 2026
+  Learn how to design robust LLM function calling pipelines that handle invalid arguments and runtime tool failures gracefully without crashing your system.
+- [How do you handle incremental models and tests when orchestrating dbt?](https://gobinda.info.np/blog/how-to-handle-incremental-models-and-tests-in-dbt/) — Dec 14, 2026
+  Learn how to manage incremental models, schema configurations, and data tests effectively when running your data transformations.
+- [Dynamic Task Mapping in Airflow for Variable Workloads](https://gobinda.info.np/blog/dynamic-task-mapping-variable-workloads/) — Dec 14, 2026
+  Learn how to use Airflow's dynamic task mapping to handle fluctuating numbers of tasks efficiently, with practical code, trade‑offs, and common pitfalls.
+- [When a Data Vault Actually Helps: Practical Guidance for Modern Data Teams](https://gobinda.info.np/blog/when-data-vault-helps-practical-guidance/) — Dec 14, 2026
+  Learn when a Data Vault model is the right choice, how to implement it with staging and incremental loads, and avoid common pitfalls.
 - [Practical Snowpipe Ingestion Patterns for Low‑Latency Data Pipelines](https://gobinda.info.np/blog/practical-snowpipe-ingestion-patterns/) — Dec 13, 2026
   Learn concrete Snowpipe ingestion patterns, trade‑offs, and implementation steps that let data engineers build reliable low‑latency pipelines on Snowflake.
-- [Choosing Between Synapse Dedicated SQL Pools and Serverless](https://gobinda.info.np/blog/synapse-dedicated-sql-pools-vs-serverless/) — Dec 13, 2026
-  Learn when to use dedicated SQL pools versus serverless SQL pools in Azure Synapse Analytics for your data warehouse workloads.
-- [Demystifying Apache Spark Structured Streaming Checkpoints](https://gobinda.info.np/blog/demystifying-apache-spark-structured-streaming-checkpoints/) — Dec 13, 2026
-  Learn how Apache Spark Structured Streaming checkpoints manage state, metadata, and fault tolerance in production pipelines.
-- [Why NULL Breaks Constraints and Joins in SQL Databases](https://gobinda.info.np/blog/why-null-breaks-constraints-joins-sql/) — Dec 13, 2026
-  Explore how NULL values alter SQL execution, break uniqueness and foreign key constraints, and silently change join logic.
-- [Packaging Internal Data Libraries with pyproject.toml: A Practical Guide for Data Teams](https://gobinda.info.np/blog/packaging-internal-data-libraries-pyproject-toml/) — Dec 13, 2026
-  Learn how to structure, version, and publish reusable Python data libraries using pyproject.toml for internal package registries.
 <!-- BLOG_END -->
 
 <p align="center">
