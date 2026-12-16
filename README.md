@@ -118,6 +118,8 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
+- [How do you design caching layers and invalidation for analytics pipelines?](https://gobinda.info.np/blog/design-caching-layers-invalidation-analytics/) — Dec 16, 2026
+  Learn practical patterns for adding multi‑layer caches to analytics workloads and how to keep them consistent when source data changes.
 - [What should be on a code review checklist for data pull requests?](https://gobinda.info.np/blog/code-review-checklist-data-pull-requests/) — Dec 15, 2026
   Learn a practical checklist for reviewing data‑focused pull requests, covering schema contracts, test coverage, performance impact, and operational safety.
 - [When is reranking worth the latency in a RAG pipeline?](https://gobinda.info.np/blog/when-reranking-worth-latency-rag-pipeline/) — Dec 15, 2026
@@ -126,8 +128,6 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
   Learn how to design robust LLM function calling pipelines that handle invalid arguments and runtime tool failures gracefully without crashing your system.
 - [How do you handle incremental models and tests when orchestrating dbt?](https://gobinda.info.np/blog/how-to-handle-incremental-models-and-tests-in-dbt/) — Dec 14, 2026
   Learn how to manage incremental models, schema configurations, and data tests effectively when running your data transformations.
-- [Dynamic Task Mapping in Airflow for Variable Workloads](https://gobinda.info.np/blog/dynamic-task-mapping-variable-workloads/) — Dec 14, 2026
-  Learn how to use Airflow's dynamic task mapping to handle fluctuating numbers of tasks efficiently, with practical code, trade‑offs, and common pitfalls.
 <!-- BLOG_END -->
 
 <p align="center">
