@@ -118,6 +118,8 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
+- [How do you cache dependencies in CI/CD pipelines without breaking reproducibility?](https://gobinda.info.np/blog/cache-dependencies-reproducible-ci/) — Dec 18, 2026
+  Learn how to introduce a dependency cache in CI/CD while keeping builds fully reproducible, using declarative setup and isolated runners.
 - [How do you design storage tiering and lifecycle policies for cloud workloads?](https://gobinda.info.np/blog/design-storage-tiering-lifecycle-policies/) — Dec 17, 2026
   Learn how to combine storage tiering with lifecycle policies to balance performance and cost in cloud environments, with a practical example and key trade‑offs.
 - [How do you design caching layers and invalidation for analytics pipelines?](https://gobinda.info.np/blog/design-caching-layers-invalidation-analytics/) — Dec 16, 2026
@@ -126,8 +128,6 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
   Learn a practical checklist for reviewing data‑focused pull requests, covering schema contracts, test coverage, performance impact, and operational safety.
 - [When is reranking worth the latency in a RAG pipeline?](https://gobinda.info.np/blog/when-reranking-worth-latency-rag-pipeline/) — Dec 15, 2026
   Learn when introducing a cross-encoder reranker in a retrieval-augmented generation pipeline is justified despite the added latency overhead.
-- [How do you design LLM function calling patterns that fail gracefully?](https://gobinda.info.np/blog/llm-function-calling-patterns-fail-gracefully/) — Dec 14, 2026
-  Learn how to design robust LLM function calling pipelines that handle invalid arguments and runtime tool failures gracefully without crashing your system.
 <!-- BLOG_END -->
 
 <p align="center">
