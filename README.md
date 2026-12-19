@@ -118,6 +118,8 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
+- [How do you recover from a data migration that went sideways?](https://gobinda.info.np/blog/recover-from-data-migration-sideways/) — Dec 19, 2026
+  Learn practical steps to diagnose, roll back, and rebuild a data migration that failed, turning the incident into a learning opportunity for future projects.
 - [How do you cache dependencies in CI/CD pipelines without breaking reproducibility?](https://gobinda.info.np/blog/cache-dependencies-reproducible-ci/) — Dec 18, 2026
   Learn how to introduce a dependency cache in CI/CD while keeping builds fully reproducible, using declarative setup and isolated runners.
 - [How do you design storage tiering and lifecycle policies for cloud workloads?](https://gobinda.info.np/blog/design-storage-tiering-lifecycle-policies/) — Dec 17, 2026
@@ -126,8 +128,6 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
   Learn practical patterns for adding multi‑layer caches to analytics workloads and how to keep them consistent when source data changes.
 - [What should be on a code review checklist for data pull requests?](https://gobinda.info.np/blog/code-review-checklist-data-pull-requests/) — Dec 15, 2026
   Learn a practical checklist for reviewing data‑focused pull requests, covering schema contracts, test coverage, performance impact, and operational safety.
-- [When is reranking worth the latency in a RAG pipeline?](https://gobinda.info.np/blog/when-reranking-worth-latency-rag-pipeline/) — Dec 15, 2026
-  Learn when introducing a cross-encoder reranker in a retrieval-augmented generation pipeline is justified despite the added latency overhead.
 <!-- BLOG_END -->
 
 <p align="center">
