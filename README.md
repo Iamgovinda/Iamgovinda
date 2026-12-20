@@ -118,6 +118,8 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
+- [How do you define and enforce a data contract between a producer and its consumers?](https://gobinda.info.np/blog/enforce-data-contracts-producer-consumer/) — Dec 20, 2026
+  Learn what a data contract should cover, how to enforce it in CI and at runtime, and why partitioned reads keep consumers safe from silent schema breaks.
 - [How do you recover from a data migration that went sideways?](https://gobinda.info.np/blog/recover-from-data-migration-sideways/) — Dec 19, 2026
   Learn practical steps to diagnose, roll back, and rebuild a data migration that failed, turning the incident into a learning opportunity for future projects.
 - [How do you cache dependencies in CI/CD pipelines without breaking reproducibility?](https://gobinda.info.np/blog/cache-dependencies-reproducible-ci/) — Dec 18, 2026
@@ -126,8 +128,6 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
   Learn how to combine storage tiering with lifecycle policies to balance performance and cost in cloud environments, with a practical example and key trade‑offs.
 - [How do you design caching layers and invalidation for analytics pipelines?](https://gobinda.info.np/blog/design-caching-layers-invalidation-analytics/) — Dec 16, 2026
   Learn practical patterns for adding multi‑layer caches to analytics workloads and how to keep them consistent when source data changes.
-- [What should be on a code review checklist for data pull requests?](https://gobinda.info.np/blog/code-review-checklist-data-pull-requests/) — Dec 15, 2026
-  Learn a practical checklist for reviewing data‑focused pull requests, covering schema contracts, test coverage, performance impact, and operational safety.
 <!-- BLOG_END -->
 
 <p align="center">
