@@ -118,6 +118,8 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
+- [How do you read a PostgreSQL EXPLAIN ANALYZE execution plan without guessing?](https://gobinda.info.np/blog/read-postgresql-explain-analyze-without-guessing/) — Dec 22, 2026
+  Learn how to systematically read PostgreSQL EXPLAIN ANALYZE execution plans by comparing estimated versus actual row counts and understanding node metrics.
 - [How do you choose between dataclasses and Pydantic for pipeline configuration?](https://gobinda.info.np/blog/choose-dataclasses-pydantic-pipeline-config/) — Dec 21, 2026
   Learn the practical differences between Python dataclasses and Pydantic models when building pipeline configuration objects, and see a small code example to guide your choice.
 - [How do you define and enforce a data contract between a producer and its consumers?](https://gobinda.info.np/blog/enforce-data-contracts-producer-consumer/) — Dec 20, 2026
@@ -126,8 +128,6 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
   Learn practical steps to diagnose, roll back, and rebuild a data migration that failed, turning the incident into a learning opportunity for future projects.
 - [How do you cache dependencies in CI/CD pipelines without breaking reproducibility?](https://gobinda.info.np/blog/cache-dependencies-reproducible-ci/) — Dec 18, 2026
   Learn how to introduce a dependency cache in CI/CD while keeping builds fully reproducible, using declarative setup and isolated runners.
-- [How do you design storage tiering and lifecycle policies for cloud workloads?](https://gobinda.info.np/blog/design-storage-tiering-lifecycle-policies/) — Dec 17, 2026
-  Learn how to combine storage tiering with lifecycle policies to balance performance and cost in cloud environments, with a practical example and key trade‑offs.
 <!-- BLOG_END -->
 
 <p align="center">
