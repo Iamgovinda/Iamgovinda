@@ -118,6 +118,8 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
+- [How do you choose between dataclasses and Pydantic for pipeline configuration?](https://gobinda.info.np/blog/choose-dataclasses-pydantic-pipeline-config/) — Dec 21, 2026
+  Learn the practical differences between Python dataclasses and Pydantic models when building pipeline configuration objects, and see a small code example to guide your choice.
 - [How do you define and enforce a data contract between a producer and its consumers?](https://gobinda.info.np/blog/enforce-data-contracts-producer-consumer/) — Dec 20, 2026
   Learn what a data contract should cover, how to enforce it in CI and at runtime, and why partitioned reads keep consumers safe from silent schema breaks.
 - [How do you recover from a data migration that went sideways?](https://gobinda.info.np/blog/recover-from-data-migration-sideways/) — Dec 19, 2026
@@ -126,8 +128,6 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
   Learn how to introduce a dependency cache in CI/CD while keeping builds fully reproducible, using declarative setup and isolated runners.
 - [How do you design storage tiering and lifecycle policies for cloud workloads?](https://gobinda.info.np/blog/design-storage-tiering-lifecycle-policies/) — Dec 17, 2026
   Learn how to combine storage tiering with lifecycle policies to balance performance and cost in cloud environments, with a practical example and key trade‑offs.
-- [How do you design caching layers and invalidation for analytics pipelines?](https://gobinda.info.np/blog/design-caching-layers-invalidation-analytics/) — Dec 16, 2026
-  Learn practical patterns for adding multi‑layer caches to analytics workloads and how to keep them consistent when source data changes.
 <!-- BLOG_END -->
 
 <p align="center">
