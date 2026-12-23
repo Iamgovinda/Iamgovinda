@@ -118,6 +118,8 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
+- [How do you tune shuffle partitions and handle data skew in PySpark joins?](https://gobinda.info.np/blog/tune-shuffle-skew-pyspark-joins/) — Dec 23, 2026
+  Learn practical steps to adjust shuffle partition counts, enable Adaptive Query Execution, and mitigate skewed keys when joining DataFrames in PySpark.
 - [How do you read a PostgreSQL EXPLAIN ANALYZE execution plan without guessing?](https://gobinda.info.np/blog/read-postgresql-explain-analyze-without-guessing/) — Dec 22, 2026
   Learn how to systematically read PostgreSQL EXPLAIN ANALYZE execution plans by comparing estimated versus actual row counts and understanding node metrics.
 - [How do you choose between dataclasses and Pydantic for pipeline configuration?](https://gobinda.info.np/blog/choose-dataclasses-pydantic-pipeline-config/) — Dec 21, 2026
@@ -126,8 +128,6 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
   Learn what a data contract should cover, how to enforce it in CI and at runtime, and why partitioned reads keep consumers safe from silent schema breaks.
 - [How do you recover from a data migration that went sideways?](https://gobinda.info.np/blog/recover-from-data-migration-sideways/) — Dec 19, 2026
   Learn practical steps to diagnose, roll back, and rebuild a data migration that failed, turning the incident into a learning opportunity for future projects.
-- [How do you cache dependencies in CI/CD pipelines without breaking reproducibility?](https://gobinda.info.np/blog/cache-dependencies-reproducible-ci/) — Dec 18, 2026
-  Learn how to introduce a dependency cache in CI/CD while keeping builds fully reproducible, using declarative setup and isolated runners.
 <!-- BLOG_END -->
 
 <p align="center">
