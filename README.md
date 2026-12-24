@@ -118,6 +118,8 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
+- [How do you optimize Azure Data Factory copy activity performance for large datasets?](https://gobinda.info.np/blog/optimize-azure-data-factory-copy-activity-performance/) — Dec 24, 2026
+  Learn how to optimize Azure Data Factory copy activity performance using integration runtime scaling and parallel execution strategies.
 - [How do you tune shuffle partitions and handle data skew in PySpark joins?](https://gobinda.info.np/blog/tune-shuffle-skew-pyspark-joins/) — Dec 23, 2026
   Learn practical steps to adjust shuffle partition counts, enable Adaptive Query Execution, and mitigate skewed keys when joining DataFrames in PySpark.
 - [How do you read a PostgreSQL EXPLAIN ANALYZE execution plan without guessing?](https://gobinda.info.np/blog/read-postgresql-explain-analyze-without-guessing/) — Dec 22, 2026
@@ -126,8 +128,6 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
   Learn the practical differences between Python dataclasses and Pydantic models when building pipeline configuration objects, and see a small code example to guide your choice.
 - [How do you define and enforce a data contract between a producer and its consumers?](https://gobinda.info.np/blog/enforce-data-contracts-producer-consumer/) — Dec 20, 2026
   Learn what a data contract should cover, how to enforce it in CI and at runtime, and why partitioned reads keep consumers safe from silent schema breaks.
-- [How do you recover from a data migration that went sideways?](https://gobinda.info.np/blog/recover-from-data-migration-sideways/) — Dec 19, 2026
-  Learn practical steps to diagnose, roll back, and rebuild a data migration that failed, turning the incident into a learning opportunity for future projects.
 <!-- BLOG_END -->
 
 <p align="center">
