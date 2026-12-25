@@ -118,6 +118,8 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
+- [How do you choose between liquid clustering and traditional partitioning in Azure Databricks?](https://gobinda.info.np/blog/choose-liquid-clustering-vs-traditional-partitioning/) — Dec 25, 2026
+  Learn the practical differences between liquid clustering and static partitioning on Azure Databricks and when to use each approach.
 - [How do you optimize Azure Data Factory copy activity performance for large datasets?](https://gobinda.info.np/blog/optimize-azure-data-factory-copy-activity-performance/) — Dec 24, 2026
   Learn how to optimize Azure Data Factory copy activity performance using integration runtime scaling and parallel execution strategies.
 - [How do you tune shuffle partitions and handle data skew in PySpark joins?](https://gobinda.info.np/blog/tune-shuffle-skew-pyspark-joins/) — Dec 23, 2026
@@ -126,8 +128,6 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
   Learn how to systematically read PostgreSQL EXPLAIN ANALYZE execution plans by comparing estimated versus actual row counts and understanding node metrics.
 - [How do you choose between dataclasses and Pydantic for pipeline configuration?](https://gobinda.info.np/blog/choose-dataclasses-pydantic-pipeline-config/) — Dec 21, 2026
   Learn the practical differences between Python dataclasses and Pydantic models when building pipeline configuration objects, and see a small code example to guide your choice.
-- [How do you define and enforce a data contract between a producer and its consumers?](https://gobinda.info.np/blog/enforce-data-contracts-producer-consumer/) — Dec 20, 2026
-  Learn what a data contract should cover, how to enforce it in CI and at runtime, and why partitioned reads keep consumers safe from silent schema breaks.
 <!-- BLOG_END -->
 
 <p align="center">
