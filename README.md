@@ -118,6 +118,8 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
+- [How do you decide when to use clustering keys in Snowflake?](https://gobinda.info.np/blog/how-to-use-cluster-keys-snowflake/) — Dec 26, 2026
+  Learn practical criteria for adding a clustering key to a Snowflake table, see cost trade‑offs, and get a concise example of a well‑chosen key.
 - [How do you choose between liquid clustering and traditional partitioning in Azure Databricks?](https://gobinda.info.np/blog/choose-liquid-clustering-vs-traditional-partitioning/) — Dec 25, 2026
   Learn the practical differences between liquid clustering and static partitioning on Azure Databricks and when to use each approach.
 - [How do you optimize Azure Data Factory copy activity performance for large datasets?](https://gobinda.info.np/blog/optimize-azure-data-factory-copy-activity-performance/) — Dec 24, 2026
@@ -126,8 +128,6 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
   Learn practical steps to adjust shuffle partition counts, enable Adaptive Query Execution, and mitigate skewed keys when joining DataFrames in PySpark.
 - [How do you read a PostgreSQL EXPLAIN ANALYZE execution plan without guessing?](https://gobinda.info.np/blog/read-postgresql-explain-analyze-without-guessing/) — Dec 22, 2026
   Learn how to systematically read PostgreSQL EXPLAIN ANALYZE execution plans by comparing estimated versus actual row counts and understanding node metrics.
-- [How do you choose between dataclasses and Pydantic for pipeline configuration?](https://gobinda.info.np/blog/choose-dataclasses-pydantic-pipeline-config/) — Dec 21, 2026
-  Learn the practical differences between Python dataclasses and Pydantic models when building pipeline configuration objects, and see a small code example to guide your choice.
 <!-- BLOG_END -->
 
 <p align="center">
