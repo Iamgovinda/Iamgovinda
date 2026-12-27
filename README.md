@@ -118,6 +118,8 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
+- [How do you decide between a star schema and a wide table for analytical workloads?](https://gobinda.info.np/blog/choose-star-schema-vs-wide-table/) — Dec 27, 2026
+  Learn the trade‑offs of star schemas versus wide tables, when each model shines, and how to implement them with practical SQL examples for modern analytics pipelines.
 - [How do you decide when to use clustering keys in Snowflake?](https://gobinda.info.np/blog/how-to-use-cluster-keys-snowflake/) — Dec 26, 2026
   Learn practical criteria for adding a clustering key to a Snowflake table, see cost trade‑offs, and get a concise example of a well‑chosen key.
 - [How do you choose between liquid clustering and traditional partitioning in Azure Databricks?](https://gobinda.info.np/blog/choose-liquid-clustering-vs-traditional-partitioning/) — Dec 25, 2026
@@ -126,8 +128,6 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
   Learn how to optimize Azure Data Factory copy activity performance using integration runtime scaling and parallel execution strategies.
 - [How do you tune shuffle partitions and handle data skew in PySpark joins?](https://gobinda.info.np/blog/tune-shuffle-skew-pyspark-joins/) — Dec 23, 2026
   Learn practical steps to adjust shuffle partition counts, enable Adaptive Query Execution, and mitigate skewed keys when joining DataFrames in PySpark.
-- [How do you read a PostgreSQL EXPLAIN ANALYZE execution plan without guessing?](https://gobinda.info.np/blog/read-postgresql-explain-analyze-without-guessing/) — Dec 22, 2026
-  Learn how to systematically read PostgreSQL EXPLAIN ANALYZE execution plans by comparing estimated versus actual row counts and understanding node metrics.
 <!-- BLOG_END -->
 
 <p align="center">
