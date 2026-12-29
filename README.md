@@ -118,6 +118,8 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
+- [How do you prevent duplicate rows during Apache Airflow backfills?](https://gobinda.info.np/blog/prevent-duplicate-rows-apache-airflow-backfills/) — Dec 28, 2026
+  Learn how to avoid duplicate rows during Apache Airflow pipeline backfills by replacing naive insertions with safe upsert operations.
 - [How do you decide between a star schema and a wide table for analytical workloads?](https://gobinda.info.np/blog/choose-star-schema-vs-wide-table/) — Dec 27, 2026
   Learn the trade‑offs of star schemas versus wide tables, when each model shines, and how to implement them with practical SQL examples for modern analytics pipelines.
 - [How do you decide when to use clustering keys in Snowflake?](https://gobinda.info.np/blog/how-to-use-cluster-keys-snowflake/) — Dec 26, 2026
@@ -126,8 +128,6 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
   Learn the practical differences between liquid clustering and static partitioning on Azure Databricks and when to use each approach.
 - [How do you optimize Azure Data Factory copy activity performance for large datasets?](https://gobinda.info.np/blog/optimize-azure-data-factory-copy-activity-performance/) — Dec 24, 2026
   Learn how to optimize Azure Data Factory copy activity performance using integration runtime scaling and parallel execution strategies.
-- [How do you tune shuffle partitions and handle data skew in PySpark joins?](https://gobinda.info.np/blog/tune-shuffle-skew-pyspark-joins/) — Dec 23, 2026
-  Learn practical steps to adjust shuffle partition counts, enable Adaptive Query Execution, and mitigate skewed keys when joining DataFrames in PySpark.
 <!-- BLOG_END -->
 
 <p align="center">
