@@ -118,16 +118,16 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
+- [Spark Shuffle vs Repartition: How to Balance Data Movement and Parallelism](https://gobinda.info.np/blog/spark-shuffle-vs-repartition-databricks-interview-guide/) — Dec 30, 2026
+  A practical, interview-ready guide to Spark partitions, shuffling, repartition, coalesce, AQE, data skew, and how to optimize Databricks jobs with real examples.
+- [How I’m Building a Technical Side Business in Nepal Alongside a Full-Time Job](https://gobinda.info.np/blog/technical-side-business-nepal-18-month-roadmap/) — Dec 29, 2026
+  A practical 18-month roadmap for turning Python, backend, and data engineering skills into recurring side income without quitting a full-time job.
 - [How do you structure a dbt project with hundreds of models?](https://gobinda.info.np/blog/dbt-project-structure-hundreds-of-models/) — Dec 29, 2026
   A practical layout for large dbt projects: domain-first folders, layer prefixes, co-located YAML tests, and config-based selectors so runs and audits stay predictable.
 - [How do you prevent duplicate rows during Apache Airflow backfills?](https://gobinda.info.np/blog/prevent-duplicate-rows-apache-airflow-backfills/) — Dec 28, 2026
   Learn how to avoid duplicate rows during Apache Airflow pipeline backfills by replacing naive insertions with safe upsert operations.
 - [How do you decide between a star schema and a wide table for analytical workloads?](https://gobinda.info.np/blog/choose-star-schema-vs-wide-table/) — Dec 27, 2026
   Learn the trade‑offs of star schemas versus wide tables, when each model shines, and how to implement them with practical SQL examples for modern analytics pipelines.
-- [How do you decide when to use clustering keys in Snowflake?](https://gobinda.info.np/blog/how-to-use-cluster-keys-snowflake/) — Dec 26, 2026
-  Learn practical criteria for adding a clustering key to a Snowflake table, see cost trade‑offs, and get a concise example of a well‑chosen key.
-- [How do you choose between liquid clustering and traditional partitioning in Azure Databricks?](https://gobinda.info.np/blog/choose-liquid-clustering-vs-traditional-partitioning/) — Dec 25, 2026
-  Learn the practical differences between liquid clustering and static partitioning on Azure Databricks and when to use each approach.
 <!-- BLOG_END -->
 
 <p align="center">
