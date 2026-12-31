@@ -118,6 +118,8 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
+- [How do you build a small prompt evaluation harness for structured model outputs?](https://gobinda.info.np/blog/build-prompt-evaluation-harness-structured-outputs/) — Dec 31, 2026
+  Learn how to build a lightweight prompt evaluation harness using structured outputs and schemas to systematically test generative AI models.
 - [Spark Shuffle vs Repartition: How to Balance Data Movement and Parallelism](https://gobinda.info.np/blog/spark-shuffle-vs-repartition-databricks-interview-guide/) — Dec 30, 2026
   A practical, interview-ready guide to Spark partitions, shuffling, repartition, coalesce, AQE, data skew, and how to optimize Databricks jobs with real examples.
 - [How I’m Building a Technical Side Business in Nepal Alongside a Full-Time Job](https://gobinda.info.np/blog/technical-side-business-nepal-18-month-roadmap/) — Dec 29, 2026
@@ -126,8 +128,6 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
   A practical layout for large dbt projects: domain-first folders, layer prefixes, co-located YAML tests, and config-based selectors so runs and audits stay predictable.
 - [How do you prevent duplicate rows during Apache Airflow backfills?](https://gobinda.info.np/blog/prevent-duplicate-rows-apache-airflow-backfills/) — Dec 28, 2026
   Learn how to avoid duplicate rows during Apache Airflow pipeline backfills by replacing naive insertions with safe upsert operations.
-- [How do you decide between a star schema and a wide table for analytical workloads?](https://gobinda.info.np/blog/choose-star-schema-vs-wide-table/) — Dec 27, 2026
-  Learn the trade‑offs of star schemas versus wide tables, when each model shines, and how to implement them with practical SQL examples for modern analytics pipelines.
 <!-- BLOG_END -->
 
 <p align="center">
