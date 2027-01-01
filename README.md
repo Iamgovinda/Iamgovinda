@@ -118,6 +118,8 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
+- [How do you optimise a slow-running Spark job?](https://gobinda.info.np/blog/how-to-optimise-slow-running-spark-job/) — Jan 01, 2027
+  A practical Databricks interview guide to diagnosing slow Spark jobs with Spark UI, query plans, shuffle metrics, join strategies, partition tuning, and Delta Lake optimisation.
 - [How do you build a small prompt evaluation harness for structured model outputs?](https://gobinda.info.np/blog/build-prompt-evaluation-harness-structured-outputs/) — Dec 31, 2026
   Learn how to build a lightweight prompt evaluation harness using structured outputs and schemas to systematically test generative AI models.
 - [Spark Shuffle vs Repartition: How to Balance Data Movement and Parallelism](https://gobinda.info.np/blog/spark-shuffle-vs-repartition-databricks-interview-guide/) — Dec 30, 2026
@@ -126,8 +128,6 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
   A practical 18-month roadmap for turning Python, backend, and data engineering skills into recurring side income without quitting a full-time job.
 - [How do you structure a dbt project with hundreds of models?](https://gobinda.info.np/blog/dbt-project-structure-hundreds-of-models/) — Dec 29, 2026
   A practical layout for large dbt projects: domain-first folders, layer prefixes, co-located YAML tests, and config-based selectors so runs and audits stay predictable.
-- [How do you prevent duplicate rows during Apache Airflow backfills?](https://gobinda.info.np/blog/prevent-duplicate-rows-apache-airflow-backfills/) — Dec 28, 2026
-  Learn how to avoid duplicate rows during Apache Airflow pipeline backfills by replacing naive insertions with safe upsert operations.
 <!-- BLOG_END -->
 
 <p align="center">
