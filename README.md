@@ -118,16 +118,16 @@ Six interactive visualizations plus a head-to-head algorithm race, all in **one 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG_START -->
-- [How do you optimise a slow-running Spark job?](https://gobinda.info.np/blog/how-to-optimise-slow-running-spark-job/) — Jan 01, 2027
-  A practical Databricks interview guide to diagnosing slow Spark jobs with Spark UI, query plans, shuffle metrics, join strategies, partition tuning, and Delta Lake optimisation.
+- [Reliable CDC Pipeline Design](https://gobinda.info.np/blog/designing-reliable-cdc-pipeline-system-design/) — Jan 01, 2027
+  Design a reliable CDC pipeline with change capture, ordering, retries, deletes, deduplication, and a trusted analytics layer.
+- [Optimize Slow Spark Jobs in Databricks](https://gobinda.info.np/blog/how-to-optimise-slow-running-spark-job/) — Jan 01, 2027
+  Diagnose slow Spark jobs with the Spark UI, query plans, shuffle metrics, skew analysis, join tuning, and Delta Lake optimization.
 - [How do you build a small prompt evaluation harness for structured model outputs?](https://gobinda.info.np/blog/build-prompt-evaluation-harness-structured-outputs/) — Dec 31, 2026
   Learn how to build a lightweight prompt evaluation harness using structured outputs and schemas to systematically test generative AI models.
-- [Spark Shuffle vs Repartition: How to Balance Data Movement and Parallelism](https://gobinda.info.np/blog/spark-shuffle-vs-repartition-databricks-interview-guide/) — Dec 30, 2026
-  A practical, interview-ready guide to Spark partitions, shuffling, repartition, coalesce, AQE, data skew, and how to optimize Databricks jobs with real examples.
+- [Spark Shuffle vs Repartition in Databricks](https://gobinda.info.np/blog/spark-shuffle-vs-repartition-databricks-interview-guide/) — Dec 30, 2026
+  Compare Spark shuffle, repartition, and coalesce, with practical guidance on AQE, data skew, and Databricks job performance.
 - [How I’m Building a Technical Side Business in Nepal Alongside a Full-Time Job](https://gobinda.info.np/blog/technical-side-business-nepal-18-month-roadmap/) — Dec 29, 2026
   A practical 18-month roadmap for turning Python, backend, and data engineering skills into recurring side income without quitting a full-time job.
-- [How do you structure a dbt project with hundreds of models?](https://gobinda.info.np/blog/dbt-project-structure-hundreds-of-models/) — Dec 29, 2026
-  A practical layout for large dbt projects: domain-first folders, layer prefixes, co-located YAML tests, and config-based selectors so runs and audits stay predictable.
 <!-- BLOG_END -->
 
 <p align="center">
